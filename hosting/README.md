@@ -71,6 +71,38 @@ az átálláshoz. A szabály nem érinti a kottákat, zenei ZIP-eket vagy más
 letöltéseket. Ha a tárhely külön CORS-fejlécet is hozzáad, ügyelj arra, hogy
 csak egy `Access-Control-Allow-Origin: *` legyen a válaszban.
 
+## Összes DTX letöltése egy ZIP-ben
+
+1. A `dtx-bundle.php`-t másold a már telepített `catalog.php` mellé. A szerveren
+   a `curl` mellett a PHP `zip` bővítménye és a `codeload.github.com` felé is
+   HTTPS-kapcsolat kell. A meglévő, PHP-ból írható `cache` mappát használja.
+2. Hozd létre a `downloads/enektarak/osszes-dtx.php` fájlt a webgyökér alatt:
+
+   ```php
+   <?php
+   require '/home/orgonam/diatar_catalog/dtx-bundle.php';
+   diatar_send_dtx_bundle();
+   ```
+
+3. Az Énektárak oldalon a kívánt helyre tedd a linket. Nem kell hozzá új
+   átírási szabály, `download` attribútum vagy JavaScript:
+
+   ```html
+   <a href="/downloads/enektarak/osszes-dtx.php">Összes DTX letöltése (ZIP)</a>
+   ```
+
+Az első kérés letölti az aktuális katalógus commitjához tartozó GitHub
+forrásarchívumot, és a katalógusban szereplő DTX-fájlokra szűri. A szerver
+`Diatar-DTX.zip` néven adja vissza. A következő kérések addig a kész ZIP-et
+kapják, amíg a katalógus commitja nem változik. Új verziónál az első kérés
+készíti el az új csomagot; sikertelen előállításnál nem küld hiányos ZIP-et.
+Ellenőrzés:
+
+```text
+curl -fSL -o Diatar-DTX.zip https://diatar.eu/downloads/enektarak/osszes-dtx.php
+unzip -t Diatar-DTX.zip
+```
+
 ## Ellenőrzés
 
 ```text

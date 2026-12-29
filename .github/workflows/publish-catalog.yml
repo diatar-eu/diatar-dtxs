@@ -1,0 +1,48 @@
+name: Publish download catalog
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-download-catalog
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Publish catalog.json
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 tools/generate_catalog.py > "$RUNNER_TEMP/catalog.json"
+          blob=$(git hash-object -w "$RUNNER_TEMP/catalog.json")
+          tree=$(printf '100644 blob %s\tcatalog.json\n' "$blob" | git mktree)
+
+          branch=refs/heads/catalog
+          parent=()
+          published=$(git ls-remote origin "$branch")
+          if [[ -n $published ]]; then
+            git fetch --no-tags origin "$branch"
+            previous=$(git rev-parse FETCH_HEAD)
+            if [[ $(git rev-parse "$previous^{tree}") == "$tree" ]]; then
+              exit 0
+            fi
+            parent=(-p "$previous")
+          fi
+
+          commit=$(git -c user.name='github-actions[bot]' \
+            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit-tree "$tree" "${parent[@]}" -m "Publish catalog for $(git rev-parse HEAD)")
+          git push origin "$commit:$branch"

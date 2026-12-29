@@ -1,0 +1,857 @@
+{
+  "commit": "48358ce6d260c415ca0ce1113afa7877fffc667d",
+  "dtx": [
+    {
+      "name": "AKE.dtx",
+      "path": "AKE.dtx",
+      "size": 49857,
+      "timestamp": "20230927223626",
+      "long_title": "Adventi és karacsonyi",
+      "short_title": "AKÉ",
+      "group": "Mise és liturgia",
+      "order": "0"
+    },
+    {
+      "name": "ERE.dtx",
+      "path": "ERE.dtx",
+      "size": 572354,
+      "timestamp": "20230927223626",
+      "long_title": "Erdélyi Református Énekeskönyv",
+      "short_title": "E.Ref",
+      "group": "Egyházak",
+      "order": "0"
+    },
+    {
+      "name": "Gotteslob.dtx",
+      "path": "Gotteslob.dtx",
+      "size": 582923,
+      "timestamp": "20230927223626",
+      "long_title": "Gotteslob",
+      "short_title": "GL",
+      "group": "Nemzetiségi, helyi",
+      "order": "0"
+    },
+    {
+      "name": "Kirchenlied.dtx",
+      "path": "Kirchenlied.dtx",
+      "size": 41482,
+      "timestamp": "20230927223626",
+      "long_title": "Kirchenlieder",
+      "short_title": "Lieder",
+      "group": "Nemzetiségi, helyi",
+      "order": "0"
+    },
+    {
+      "name": "adventista.dtx",
+      "path": "adventista.dtx",
+      "size": 460074,
+      "timestamp": "20230927223626",
+      "long_title": "Adventista",
+      "short_title": "Adventista",
+      "group": "Egyházak",
+      "order": "0"
+    },
+    {
+      "name": "alleluja.dtx",
+      "path": "alleluja.dtx",
+      "size": 6185,
+      "timestamp": "20230927223626",
+      "long_title": "Alleluja dallamok",
+      "short_title": "alleluja",
+      "group": "Mise és liturgia",
+      "order": "8"
+    },
+    {
+      "name": "baka.dtx",
+      "path": "baka.dtx",
+      "size": 528966,
+      "timestamp": "20261208221844",
+      "long_title": "Baka-féle Erdélyegyházmegyei Énekeskönyv",
+      "short_title": "Baka",
+      "group": "Nemzetiségi, helyi",
+      "order": "0"
+    },
+    {
+      "name": "baptista.dtx",
+      "path": "baptista.dtx",
+      "size": 426313,
+      "timestamp": "20230927223626",
+      "long_title": "Baptista",
+      "short_title": "Bapt",
+      "group": "Egyházak",
+      "order": "0"
+    },
+    {
+      "name": "barnakonyv.dtx",
+      "path": "barnakonyv.dtx",
+      "size": 36959,
+      "timestamp": "20260804214124",
+      "long_title": "Barna Könyv",
+      "short_title": "Barna",
+      "group": "Ifjúsági",
+      "order": "0"
+    },
+    {
+      "name": "bucsu.dtx",
+      "path": "bucsu.dtx",
+      "size": 77894,
+      "timestamp": "20230927223626",
+      "long_title": "Búcsújárók könyve",
+      "short_title": "Búcsú",
+      "group": "Mise és liturgia",
+      "order": "0"
+    },
+    {
+      "name": "csanyi.dtx",
+      "path": "csanyi.dtx",
+      "size": 44148,
+      "timestamp": "20231227075447",
+      "long_title": "Szép régi énekek",
+      "short_title": "Csányi",
+      "group": "Nemzetiségi, helyi",
+      "order": "0"
+    },
+    {
+      "name": "cserkeszek.dtx",
+      "path": "cserkeszek.dtx",
+      "size": 81426,
+      "timestamp": "20230927223626",
+      "long_title": "Cserkészek daloskönyve",
+      "short_title": "Cserkész",
+      "group": "Ifjúsági",
+      "order": "0"
+    },
+    {
+      "name": "dicserjetek.dtx",
+      "path": "dicserjetek.dtx",
+      "size": 445552,
+      "timestamp": "20260809205631",
+      "long_title": "Dicsérjétek az Urat!",
+      "short_title": "DU",
+      "group": "Népénekes könyvek",
+      "order": "0"
+    },
+    {
+      "name": "dunamelleki.dtx",
+      "path": "dunamelleki.dtx",
+      "size": 135401,
+      "timestamp": "20230927223626",
+      "long_title": "Dunamelléki énekfüzetek",
+      "short_title": "Dunamelléki",
+      "group": "Egyházak",
+      "order": "0"
+    },
+    {
+      "name": "dur.dtx",
+      "path": "dur.dtx",
+      "size": 118553,
+      "timestamp": "20230927223626",
+      "long_title": "Dalolj az Úrnak!",
+      "short_title": "DÚR",
+      "group": "Ifjúsági",
+      "order": "0"
+    },
+    {
+      "name": "eke.dtx",
+      "path": "eke.dtx",
+      "size": 372221,
+      "timestamp": "20230927223626",
+      "long_title": "Evangélikus Közösség (EKE)",
+      "short_title": "EKE",
+      "group": "Egyházak",
+      "order": "0"
+    },
+    {
+      "name": "emmanuel.dtx",
+      "path": "emmanuel.dtx",
+      "size": 234318,
+      "timestamp": "20261215222440",
+      "long_title": "Emmánuel közösség",
+      "short_title": "Emmánuel",
+      "group": "Nemzetiségi, helyi",
+      "order": "0"
+    },
+    {
+      "name": "enekeljetek.dtx",
+      "path": "enekeljetek.dtx",
+      "size": 173099,
+      "timestamp": "20230927223626",
+      "long_title": "Énekeljetek az Úrnak",
+      "short_title": "ÉAÚ",
+      "group": "Nemzetiségi, helyi",
+      "order": "0"
+    },
+    {
+      "name": "eneklo_egyhaz.dtx",
+      "path": "eneklo_egyhaz.dtx",
+      "size": 561017,
+      "timestamp": "20260809205542",
+      "long_title": "Éneklő Egyház",
+      "short_title": "ÉE",
+      "group": "Népénekes könyvek",
+      "order": "5"
+    },
+    {
+      "name": "erdelyi.dtx",
+      "path": "erdelyi.dtx",
+      "size": 95657,
+      "timestamp": "20260930093120",
+      "long_title": "Erdélyi gyűjtemény",
+      "short_title": "Erd.",
+      "group": "Nemzetiségi, helyi",
+      "order": "0"
+    },
+    {
+      "name": "evang.dtx",
+      "path": "evang.dtx",
+      "size": 478881,
+      "timestamp": "20230927223626",
+      "long_title": "Evangélikus énekeskönyv",
+      "short_title": "evang",
+      "group": "Egyházak",
+      "order": "0"
+    },
+    {
+      "name": "fek.dtx",
+      "path": "fek.dtx",
+      "size": 120422,
+      "timestamp": "20230927223626",
+      "long_title": "Fiatalok Énekes Könyve",
+      "short_title": "FÉK",
+      "group": "Ifjúsági",
+      "order": "0"
+    },
+    {
+      "name": "ferences.dtx",
+      "path": "ferences.dtx",
+      "size": 16426,
+      "timestamp": "20230927223626",
+      "long_title": "Ferences Énekgyüjtemény",
+      "short_title": "ferences",
+      "group": "Nemzetiségi, helyi",
+      "order": "0"
+    },
+    {
+      "name": "gitaros.dtx",
+      "path": "gitaros.dtx",
+      "size": 95887,
+      "timestamp": "20230927223626",
+      "long_title": "Gitáros énekek",
+      "short_title": "Gitáros énekek",
+      "group": "Ifjúsági",
+      "order": "0"
+    },
+    {
+      "name": "graduale.dtx",
+      "path": "graduale.dtx",
+      "size": 369041,
+      "timestamp": "20260804214124",
+      "long_title": "Graduale Hungaricum",
+      "short_title": "GRAD",
+      "group": "Népénekes könyvek",
+      "order": "3"
+    },
+    {
+      "name": "gyongyok.dtx",
+      "path": "gyongyok.dtx",
+      "size": 385464,
+      "timestamp": "20230927223626",
+      "long_title": "Lelki Gyöngyök",
+      "short_title": "Gyöngyök",
+      "group": "Népénekes könyvek",
+      "order": "0"
+    },
+    {
+      "name": "harangszo.dtx",
+      "path": "harangszo.dtx",
+      "size": 795258,
+      "timestamp": "20230927223626",
+      "long_title": "Kottás harangszó",
+      "short_title": "Harang",
+      "group": "Népénekes könyvek",
+      "order": "0"
+    },
+    {
+      "name": "harmatozzatok.dtx",
+      "path": "harmatozzatok.dtx",
+      "size": 214260,
+      "timestamp": "20230927223626",
+      "long_title": "Harmatozzatok, egek!",
+      "short_title": "Harmatozzatok",
+      "group": "Népénekes könyvek",
+      "order": "0"
+    },
+    {
+      "name": "hitelet.dtx",
+      "path": "hitelet.dtx",
+      "size": 26798,
+      "timestamp": "20260804214124",
+      "long_title": "Hitélet",
+      "short_title": "Hitélet",
+      "group": "Nemzetiségi, helyi",
+      "order": "0"
+    },
+    {
+      "name": "iec2021.dtx",
+      "path": "iec2021.dtx",
+      "size": 10749,
+      "timestamp": "20230927223626",
+      "long_title": "Eucharisztikus kongresszus énekei",
+      "short_title": "iec2021",
+      "group": "Nemzetiségi, helyi",
+      "order": "0"
+    },
+    {
+      "name": "ima.dtx",
+      "path": "ima.dtx",
+      "size": 102153,
+      "timestamp": "20250606132924",
+      "long_title": "Imák és válaszok",
+      "short_title": "ima",
+      "group": "Mise és liturgia",
+      "order": "0"
+    },
+    {
+      "name": "jertek.dtx",
+      "path": "jertek.dtx",
+      "size": 121582,
+      "timestamp": "20230927223626",
+      "long_title": "Jertek énekeljünk (gyermekénekek)",
+      "short_title": "jertek",
+      "group": "Ifjúsági",
+      "order": "0"
+    },
+    {
+      "name": "kantoros.dtx",
+      "path": "kantoros.dtx",
+      "size": 104894,
+      "timestamp": "20230927223626",
+      "long_title": "Kántoros énekek",
+      "short_title": "Kántoros",
+      "group": "Nemzetiségi, helyi",
+      "order": "0"
+    },
+    {
+      "name": "karpatmedencei.dtx",
+      "path": "karpatmedencei.dtx",
+      "size": 234685,
+      "timestamp": "20230927223626",
+      "long_title": "Kárpát-medencei gyűjtemény",
+      "short_title": "KÉSZ",
+      "group": "Nemzetiségi, helyi",
+      "order": "0"
+    },
+    {
+      "name": "kekkonyv.dtx",
+      "path": "kekkonyv.dtx",
+      "size": 250951,
+      "timestamp": "20230927223626",
+      "long_title": "Kék Könyv",
+      "short_title": "Kék",
+      "group": "Ifjúsági",
+      "order": "0"
+    },
+    {
+      "name": "keresztut.dtx",
+      "path": "keresztut.dtx",
+      "size": 12464,
+      "timestamp": "20230927223626",
+      "long_title": "Keresztút",
+      "short_title": "+Út",
+      "group": "Mise és liturgia",
+      "order": "0"
+    },
+    {
+      "name": "krisz.dtx",
+      "path": "krisz.dtx",
+      "size": 220459,
+      "timestamp": "20230927223626",
+      "long_title": "KRISZ",
+      "short_title": "Krisz",
+      "group": "Egyházak",
+      "order": "0"
+    },
+    {
+      "name": "latin.dtx",
+      "path": "latin.dtx",
+      "size": 63249,
+      "timestamp": "20241229184031",
+      "long_title": "Latin imák és válaszok",
+      "short_title": "Latin",
+      "group": "Mise és liturgia",
+      "order": "0"
+    },
+    {
+      "name": "litaniak.dtx",
+      "path": "litaniak.dtx",
+      "size": 421149,
+      "timestamp": "20260804214124",
+      "long_title": "Litániák",
+      "short_title": "Lit",
+      "group": "Mise és liturgia",
+      "order": "0"
+    },
+    {
+      "name": "magnificat.dtx",
+      "path": "magnificat.dtx",
+      "size": 489359,
+      "timestamp": "20230927223626",
+      "long_title": "RO - Magnificat",
+      "short_title": "Magnificat",
+      "group": "Nemzetiségi, helyi",
+      "order": "0"
+    },
+    {
+      "name": "matyasfoldi.dtx",
+      "path": "matyasfoldi.dtx",
+      "size": 124365,
+      "timestamp": "20230927223626",
+      "long_title": "Gitárosok",
+      "short_title": "Gitáros",
+      "group": "Ifjúsági",
+      "order": "0"
+    },
+    {
+      "name": "meot.dtx",
+      "path": "meot.dtx",
+      "size": 35139,
+      "timestamp": "20230927223626",
+      "long_title": "MEOT Ökumenikus",
+      "short_title": "MEOT",
+      "group": "Egyházak",
+      "order": "0"
+    },
+    {
+      "name": "metodista.dtx",
+      "path": "metodista.dtx",
+      "size": 439562,
+      "timestamp": "20231227075447",
+      "long_title": "Metodista",
+      "short_title": "Met",
+      "group": "Egyházak",
+      "order": "0"
+    },
+    {
+      "name": "mgrad.dtx",
+      "path": "mgrad.dtx",
+      "size": 895974,
+      "timestamp": "20261212222256",
+      "long_title": "Magyar Graduale",
+      "short_title": "MG",
+      "group": "Népénekes könyvek",
+      "order": "0"
+    },
+    {
+      "name": "nepdalzsoltar.dtx",
+      "path": "nepdalzsoltar.dtx",
+      "size": 72809,
+      "timestamp": "20230927223626",
+      "long_title": "Ujjongj az úrnak! - népdalzsoltárok",
+      "short_title": "Népdalzsoltárok",
+      "group": "Ifjúsági",
+      "order": "0"
+    },
+    {
+      "name": "ordinarium.dtx",
+      "path": "ordinarium.dtx",
+      "size": 13040,
+      "timestamp": "20231227075447",
+      "long_title": "Ordinárium",
+      "short_title": "Ord",
+      "group": "Mise és liturgia",
+      "order": "1"
+    },
+    {
+      "name": "re21.dtx",
+      "path": "re21.dtx",
+      "size": 726376,
+      "timestamp": "20230927223626",
+      "long_title": "Új Református Énekeskönyv",
+      "short_title": "RÉ21",
+      "group": "Egyházak",
+      "order": "0"
+    },
+    {
+      "name": "reformatus.dtx",
+      "path": "reformatus.dtx",
+      "size": 667665,
+      "timestamp": "20230927223626",
+      "long_title": "Református Énekeskönyv",
+      "short_title": "Ref",
+      "group": "Egyházak",
+      "order": "0"
+    },
+    {
+      "name": "sargakonyv.dtx",
+      "path": "sargakonyv.dtx",
+      "size": 168419,
+      "timestamp": "20250606132924",
+      "long_title": "Sárga Könyv",
+      "short_title": "Sárga",
+      "group": "Ifjúsági",
+      "order": "0"
+    },
+    {
+      "name": "somogy.dtx",
+      "path": "somogy.dtx",
+      "size": 44602,
+      "timestamp": "20231227075447",
+      "long_title": "Somogyi gyűjtemény",
+      "short_title": "Somogy",
+      "group": "Nemzetiségi, helyi",
+      "order": "0"
+    },
+    {
+      "name": "szentandras.dtx",
+      "path": "szentandras.dtx",
+      "size": 160137,
+      "timestamp": "20230927223626",
+      "long_title": "Szent András Énekfüzet",
+      "short_title": "SztAE",
+      "group": "Ifjúsági",
+      "order": "0"
+    },
+    {
+      "name": "szentjanosbogar.dtx",
+      "path": "szentjanosbogar.dtx",
+      "size": 39925,
+      "timestamp": "20240807081827",
+      "long_title": "Szentjánosbogár énekeskönyv",
+      "short_title": "Szentjánosbogár",
+      "group": "Ifjúsági",
+      "order": "0"
+    },
+    {
+      "name": "szentkut.dtx",
+      "path": "szentkut.dtx",
+      "size": 166050,
+      "timestamp": "20230927223626",
+      "long_title": "Szentkúti énekek",
+      "short_title": "Szentkút",
+      "group": "Népénekes könyvek",
+      "order": "0"
+    },
+    {
+      "name": "szentsegimadas.dtx",
+      "path": "szentsegimadas.dtx",
+      "size": 10404,
+      "timestamp": "20230927223626",
+      "long_title": "Szentségimádás",
+      "short_title": "Szimádás",
+      "group": "Mise és liturgia",
+      "order": "0"
+    },
+    {
+      "name": "szili.dtx",
+      "path": "szili.dtx",
+      "size": 533070,
+      "timestamp": "20261215222415",
+      "long_title": "Az Egyházi Év Népénekei",
+      "short_title": "EN",
+      "group": "Nemzetiségi, helyi",
+      "order": "0"
+    },
+    {
+      "name": "szineskonyv.dtx",
+      "path": "szineskonyv.dtx",
+      "size": 3196,
+      "timestamp": "20261208221844",
+      "long_title": "Színes Könyv",
+      "short_title": "Színes",
+      "group": "Ifjúsági",
+      "order": "0"
+    },
+    {
+      "name": "sztlaszlo.dtx",
+      "path": "sztlaszlo.dtx",
+      "size": 26344,
+      "timestamp": "20230927223626",
+      "long_title": "Szent László énekek",
+      "short_title": "SztLászló",
+      "group": "Népénekes könyvek",
+      "order": "0"
+    },
+    {
+      "name": "sztmarton.dtx",
+      "path": "sztmarton.dtx",
+      "size": 25312,
+      "timestamp": "20230927223626",
+      "long_title": "Szent Márton tisztelete",
+      "short_title": "SztMárton",
+      "group": "Népénekes könyvek",
+      "order": "0"
+    },
+    {
+      "name": "szvu.dtx",
+      "path": "szvu.dtx",
+      "size": 382467,
+      "timestamp": "20261229102551",
+      "long_title": "Szent Vagy, Uram!",
+      "short_title": "SzVU",
+      "group": "Népénekes könyvek",
+      "order": "2"
+    },
+    {
+      "name": "szvu_elv.dtx",
+      "path": "szvu_elv.dtx",
+      "size": 409823,
+      "timestamp": "20230927223626",
+      "long_title": "Szent Vagy, Uram!_elválaszt",
+      "short_title": "SzVU",
+      "group": "Népénekes könyvek",
+      "order": "0"
+    },
+    {
+      "name": "taize.dtx",
+      "path": "taize.dtx",
+      "size": 24545,
+      "timestamp": "20230927223626",
+      "long_title": "Taize-i énekek",
+      "short_title": "Taize",
+      "group": "Ifjúsági",
+      "order": "0"
+    },
+    {
+      "name": "tapiomenti.dtx",
+      "path": "tapiomenti.dtx",
+      "size": 179253,
+      "timestamp": "20260809205631",
+      "long_title": "Tápió Menti Énekkönyv",
+      "short_title": "TGÉ",
+      "group": "Ifjúsági",
+      "order": "1"
+    },
+    {
+      "name": "templomi.dtx",
+      "path": "templomi.dtx",
+      "size": 311582,
+      "timestamp": "20261215222415",
+      "long_title": "Templomi énekeskönyv",
+      "short_title": "Templomi",
+      "group": "Nemzetiségi, helyi",
+      "order": "0"
+    },
+    {
+      "name": "ujref.dtx",
+      "path": "ujref.dtx",
+      "size": 80746,
+      "timestamp": "20230927223626",
+      "long_title": "Lélekkel és értelemmel",
+      "short_title": "ÚjRef",
+      "group": "Egyházak",
+      "order": "0"
+    },
+    {
+      "name": "unitarius.dtx",
+      "path": "unitarius.dtx",
+      "size": 183854,
+      "timestamp": "20230927223626",
+      "long_title": "Unitárius",
+      "short_title": "Uni",
+      "group": "Egyházak",
+      "order": "0"
+    },
+    {
+      "name": "veszpremi.dtx",
+      "path": "veszpremi.dtx",
+      "size": 91999,
+      "timestamp": "20240211143300",
+      "long_title": "Veszprémi Orgonakönyv",
+      "short_title": "Veszprémi",
+      "group": "Népénekes könyvek",
+      "order": "0"
+    },
+    {
+      "name": "votiv.dtx",
+      "path": "votiv.dtx",
+      "size": 30249,
+      "timestamp": "20230927223626",
+      "long_title": "Zsoltár: votív",
+      "short_title": "Zsoltár",
+      "group": "Mise és liturgia",
+      "order": "0"
+    },
+    {
+      "name": "zarandok.dtx",
+      "path": "zarandok.dtx",
+      "size": 69687,
+      "timestamp": "20230927223626",
+      "long_title": "Zarándokének",
+      "short_title": "Zarándok",
+      "group": "Népénekes könyvek",
+      "order": "0"
+    },
+    {
+      "name": "zengo.dtx",
+      "path": "zengo.dtx",
+      "size": 32840,
+      "timestamp": "20231227075447",
+      "long_title": "Zengő énekszó",
+      "short_title": "Zengő",
+      "group": "Nemzetiségi, helyi",
+      "order": "0"
+    },
+    {
+      "name": "zoldkonyv.dtx",
+      "path": "zoldkonyv.dtx",
+      "size": 152834,
+      "timestamp": "20230927223626",
+      "long_title": "ZöldKönyv",
+      "short_title": "Zöld",
+      "group": "Ifjúsági",
+      "order": "0"
+    },
+    {
+      "name": "zsolozsma.dtx",
+      "path": "zsolozsma.dtx",
+      "size": 197062,
+      "timestamp": "20261208221844",
+      "long_title": "Zsolozsma",
+      "short_title": "Zsolozsma",
+      "group": "Mise és liturgia",
+      "order": "0"
+    },
+    {
+      "name": "zsoltar.dtx",
+      "path": "zsoltar.dtx",
+      "size": 26153,
+      "timestamp": "20261208221844",
+      "long_title": "Zsoltár: vasárnapok",
+      "short_title": "Zsoltár",
+      "group": "Mise és liturgia",
+      "order": "4"
+    },
+    {
+      "name": "zsoltar_gyasz.dtx",
+      "path": "zsoltar_gyasz.dtx",
+      "size": 7598,
+      "timestamp": "20230927223626",
+      "long_title": "Zsoltár: gyászmisék",
+      "short_title": "Zsoltár",
+      "group": "Mise és liturgia",
+      "order": "0"
+    },
+    {
+      "name": "zsoltar_paratlan.dtx",
+      "path": "zsoltar_paratlan.dtx",
+      "size": 58712,
+      "timestamp": "20260804214124",
+      "long_title": "Zsoltár: páratlan hétköznap",
+      "short_title": "Zsoltár",
+      "group": "Mise és liturgia",
+      "order": "7"
+    },
+    {
+      "name": "zsoltar_paros.dtx",
+      "path": "zsoltar_paros.dtx",
+      "size": 59537,
+      "timestamp": "20260804214124",
+      "long_title": "Zsoltár: páros hétköznap",
+      "short_title": "Zsoltár",
+      "group": "Mise és liturgia",
+      "order": "6"
+    },
+    {
+      "name": "zsoltar_unnepek.dtx",
+      "path": "zsoltar_unnepek.dtx",
+      "size": 69326,
+      "timestamp": "20261229102551",
+      "long_title": "Zsoltár: ünnepek",
+      "short_title": "Zsoltár",
+      "group": "Mise és liturgia",
+      "order": "5"
+    }
+  ],
+  "dtz": [
+    {
+      "name": "dicserjetek.dtz",
+      "path": "dicserjetek.dtz",
+      "size": 14140,
+      "timestamp": "20261229102405"
+    },
+    {
+      "name": "dunamelleki.dtz",
+      "path": "dunamelleki.dtz",
+      "size": 3774,
+      "timestamp": "20261229102405"
+    },
+    {
+      "name": "dur.dtz",
+      "path": "dur.dtz",
+      "size": 3426,
+      "timestamp": "20261229102405"
+    },
+    {
+      "name": "eneklo_egyhaz.dtz",
+      "path": "eneklo_egyhaz.dtz",
+      "size": 29280,
+      "timestamp": "20261229102405"
+    },
+    {
+      "name": "graduale.dtz",
+      "path": "graduale.dtz",
+      "size": 20104,
+      "timestamp": "20261229102405"
+    },
+    {
+      "name": "ima.dtz",
+      "path": "ima.dtz",
+      "size": 3476,
+      "timestamp": "20261229102405"
+    },
+    {
+      "name": "kantoros.dtz",
+      "path": "kantoros.dtz",
+      "size": 6591,
+      "timestamp": "20261229102405"
+    },
+    {
+      "name": "sargakonyv.dtz",
+      "path": "sargakonyv.dtz",
+      "size": 3444,
+      "timestamp": "20261229102405"
+    },
+    {
+      "name": "szentkut.dtz",
+      "path": "szentkut.dtz",
+      "size": 1731,
+      "timestamp": "20261229102405"
+    },
+    {
+      "name": "szvu.dtz",
+      "path": "szvu.dtz",
+      "size": 136026,
+      "timestamp": "20261229102405"
+    },
+    {
+      "name": "unitarius.dtz",
+      "path": "unitarius.dtz",
+      "size": 5684,
+      "timestamp": "20261229102405"
+    },
+    {
+      "name": "zsoltar.dtz",
+      "path": "zsoltar.dtz",
+      "size": 5975,
+      "timestamp": "20261229102405"
+    },
+    {
+      "name": "zsoltar_paratlan.dtz",
+      "path": "zsoltar_paratlan.dtz",
+      "size": 1317,
+      "timestamp": "20261229102405"
+    },
+    {
+      "name": "zsoltar_paros.dtz",
+      "path": "zsoltar_paros.dtz",
+      "size": 1317,
+      "timestamp": "20261229102405"
+    },
+    {
+      "name": "zsoltar_unnepek.dtz",
+      "path": "zsoltar_unnepek.dtz",
+      "size": 4382,
+      "timestamp": "20261229102405"
+    }
+  ]
+}
